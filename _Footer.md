@@ -21,11 +21,16 @@
 |16|Number of operations?| Machine should be work at least 8-10 attempts.|yes|||
 
 
-By-
+By -
+
+
 1 . Sharanu
-2 . 
-3 . 
-4 .
+
+2 . Vaibhav
+
+3 . Satish
+
+4 . Simran
 
 
 			
