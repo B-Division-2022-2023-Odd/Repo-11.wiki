@@ -16,5 +16,5 @@ GATHERING PARTINENT INFORMATION
 |-----|------------|------|------|
 |01|VAIBHAV|https://www.youtube.com/watch?|https://www.youtube.com/watch?|
 |02|SIMRAN|https://www.instructables.com/|https://youtu.be/kuKMYj1msRU|
-|03|SATISH|https://youtu.be/tm4zm0hK72khttps: |//youtu.be/WHmyM8-KNYA|
+|03|SATISH|https://youtu.be/tm4zm0hK72k|https://youtu.be/WHmyM8-KNYA|
 |04|SHARANU|https://youtu.be/mOEqhjynxPc|https://youtu.be/2nxTfGiUNCk|
