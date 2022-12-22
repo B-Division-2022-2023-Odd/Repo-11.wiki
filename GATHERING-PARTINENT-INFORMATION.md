@@ -15,6 +15,6 @@ GATHERING PARTINENT INFORMATION
 |SL.NO|STUDENT NAME|LINK 1|LINK 2|
 |-----|------------|------|------|
 |01|VAIBHAV|https://youtu.be/rhWaHSUVGco|https://youtu.be/tm4zm0hK72k|
-|02|SIMRAN|https://youtu.be/Qk7he0Z1pTo|https://youtu.be/2kv9eeKqNk|
+|02|SIMRAN|https://youtu.be/N_ZXli9EoBQ|https://youtu.be/2kv9eeKqNk|
 |03|SATISH|https://youtu.be/tm4zm0hK72k|https://youtu.be/WHmyM8-KNYA|
 |04|SHARANU|https://youtu.be/mOEqhjynxPc|https://youtu.be/2nxTfGiUNCk|
