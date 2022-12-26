@@ -29,11 +29,16 @@ it is good idea to produce a machine that can reduce the work and time of foldin
 
 
 
-Roll no 251 name 
+Roll no 251 Name: vaibhav 
+
+Working principle of cloth folding machine:
 
 
-
-
-
+The machine is used to replace the person's manual operation 
+to realize the folding and winding. The machine lays the 
+clothes on the folding board, and the folding board is inclined 
+at a certain angle. The pressure plate limits the width of the 
+folded clothes, and the folding slider moves on the guide rail 
+to automatically fold the clothes out of the regular rectangle.
 
 
