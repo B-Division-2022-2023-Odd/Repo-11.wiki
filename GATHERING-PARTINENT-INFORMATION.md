@@ -18,7 +18,15 @@ the project introduces the design process and design result of cloth folding mac
 it is good idea to produce a machine that can reduce the work and time of folding clothes.the clothe folding machine is designed and produced by a group of three engineering students. the final product is designed through using four flipboard are used to fold the cloths and flipboard are gets rotated according to the rotation of DC motors that are attached to the hinges of flipboards and there is battery is used to supply the electricity to the machine and sensor senses the presence of clothes and these is the machanism of clothes folding ..
 
   
-  
+
+ Roll no:251 vaibhav
+
+The Working principle of cloth folding machine:The machine is used to replace the person's manual operation 
+to realize the folding and winding. The machine lays the 
+clothes on the folding board, and the folding board is inclined 
+at a certain angle. The pressure plate limits the width of the 
+folded clothes, and the folding slider moves on the guide rail 
+to automatically fold the clothes out of the regular rectangle.
 
 
 
