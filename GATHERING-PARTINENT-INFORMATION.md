@@ -6,3 +6,26 @@
 |02|SIMRAN|https://youtu.be/wa4NP4a70ug|https://youtu.be/2nxTfGiUNCk|Flip Boards|These flipboards are used to fold the cloths.|Flipboards gets rotated according to the rotation of DC motors that are attached to the hinges of the flipboards.|
 |03|SATISH|https://youtu.be/tm4zm0hK72k|https://youtu.be/WHmyM8-KNYA|Battery|Battery is used to supply electricity of the machine|  A battery works on the oxidation and reduction reaction of an electrolyte with metals.|
 |04|SHARANU|https://youtu.be/mOEqhjynxPc|https://youtu.be/2nxTfGiUNCk|IR Sensor|Ir Sensor senses the presence of cloths.|An IR Sensor consists of an IR LED and IR Photodiode, together they are called as optoCoupler. It wors on principleof optics.|
+
+
+
+
+
+
+01 sharanu
+the project introduces the design process and design result of cloth folding machine sinsec,clothes folding is always a tedious prosses for most people,
+it is good idea to produce a machine that can reduce the work and time of folding clothes.the clothe folding machine is designed and produced by a group of three engineering students. the final product is designed through using four flipboard are used to fold the cloths and flipboard are gets rotated according to the rotation of DC motors that are attached to the hinges of flipboards and there is battery is used to supply the electricity to the machine and sensor senses the presence of clothes and these is the machanism of clothes folding ..
+
+
+ 
+and the sensor senses the  
+  
+
+
+
+
+
+
+
+
+
