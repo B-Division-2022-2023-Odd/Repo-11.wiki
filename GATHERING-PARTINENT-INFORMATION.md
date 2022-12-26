@@ -12,13 +12,12 @@
 
 
 
-01 sharanu
+ Roolno:201   sharanu ;
+   
 the project introduces the design process and design result of cloth folding machine sinsec,clothes folding is always a tedious prosses for most people,
 it is good idea to produce a machine that can reduce the work and time of folding clothes.the clothe folding machine is designed and produced by a group of three engineering students. the final product is designed through using four flipboard are used to fold the cloths and flipboard are gets rotated according to the rotation of DC motors that are attached to the hinges of flipboards and there is battery is used to supply the electricity to the machine and sensor senses the presence of clothes and these is the machanism of clothes folding ..
 
-
- 
-and the sensor senses the  
+  
   
 
 
