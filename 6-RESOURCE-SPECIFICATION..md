@@ -1,0 +1,23 @@
+6.1 FLOW CHART:
+--------------------------------------------
+![image](https://user-images.githubusercontent.com/119655396/212552290-542a9bd0-1c1f-4838-bac0-0778bd5bd052.png)
+
+
+
+6.2 BILL PF MATERIALS (BOM).
+---------------------------------------------------------
+|SL.NO|  PART NAME     |   MATERIAL WITH WHICH THE PART IS MADE UP OF  | DESRIPTION ABOUT PART  |  QUANTITY REQUIRED  |
+|-----|----------------|-----------------------------------------------|------------------------|---------------------|
+|01|Button|Plastic|Rough and high strength|1|
+|02|Photo sensor|Plastic and glass fibers with electric materials|Range 50mm to 5m, the Q5X provides reliable long|2|
+|03|PIR sensor|Plastic and glass fibers with electric materials|Rugged high speed sensor sensing the ranges up to 200m|2|
+|04|Hinges|steel,rod|2cm long with have net bolts|5|
+|05|Flipping boards|Acrylic sheet and plastic|(10x20)m,(10x10)m|4|
+|06|Micro servo motor|-|10gm-cm,360|1|
+|07|DC-Motor|-|12v,10rpm|1|
+|08|Pinion(motor)|Steel|High strength,rough in circular shape|2|
+|09|Rock|Steel|10m,Length|2|
+|10|LED|-|2mm,high volt|1|
+|11|Trey|Made up of plastic|(5x5x5x5)m|1|
+|12|Net and Bolts|Steel,Rod|its used on hinges|20|
+|13|Automatic Machine|made up of mechatronics|High strength and 2x2m, automatic despensing the cloths after folding process completed|1|
