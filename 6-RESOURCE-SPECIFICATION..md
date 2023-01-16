@@ -21,3 +21,22 @@
 |11|Trey|Made up of plastic|(5x5x5x5)m|1|
 |12|Net and Bolts|Steel,Rod|its used on hinges|20|
 |13|Automatic Machine|made up of mechatronics|High strength and 2x2m, automatic despensing the cloths after folding process completed|1|
+
+
+
+
+Volume of top plate:
+
+V1=10.311.40.1 V1=11.742
+
+Volume of side plate:
+
+V2=(5.14.80.1)^2 v2=4.896
+
+V3=3.948
+
+Total volume=20.583
+
+m=dv m=7.8520.83 m=161.57
+
+T=161.579.86.3/2 T=4987.66/2 T=2493.8360 T=2.493
