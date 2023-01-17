@@ -31,11 +31,10 @@
 |11|Net and Bolts|Steel,Rod|its used on hinges|20|
 |12|Flipping Mechanism |made up of mechatronics|High strength and 2x2m, automatic despensing the cloths after folding process completed|1|3
 
-   
-
-
-Volume of top plate:
-
+6.3 Circuit Diagram.
+--------------------------
+ 6.3.1 
+  
 V1=10.311.40.1 V1=11.742
 
 Volume of side plate:
