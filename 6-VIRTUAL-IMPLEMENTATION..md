@@ -33,6 +33,7 @@
 |13|Automatic Machine|made up of mechatronics|High strength and 2x2m, automatic despensing the cloths after folding process completed|1|
 
 
+   
 
 
 Volume of top plate:
