@@ -1,10 +1,20 @@
 6.1 FLOW CHART:
 --------------------------------------------
-![image](https://user-images.githubusercontent.com/119655396/212552290-542a9bd0-1c1f-4838-bac0-0778bd5bd052.png)
+6.1.1 Sensing process.
+-----------------------------
+![image](https://user-images.githubusercontent.com/119655396/212935452-a1747924-2e34-484e-bff8-c7c1c9a6a0a1.png)
 
 
+6.1.2 Folding Process
+------------------------------------------
+![image](https://user-images.githubusercontent.com/119655396/212940425-18c43d21-d56c-432b-8fc3-c3852a887952.png)
 
-6.2 BILL PF MATERIALS (BOM).
+6.1.3 Despensing process.
+---------------------------------------
+![image](https://user-images.githubusercontent.com/119655396/212942256-ae4e71cc-b72c-4edf-b851-ae5bab141734.png)
+
+
+6.2 BILL OF MATERIALS (BOM).
 ---------------------------------------------------------
 |SL.NO|  PART NAME     |   MATERIAL WITH WHICH THE PART IS MADE UP OF  | DESRIPTION ABOUT PART  |  QUANTITY REQUIRED  |
 |-----|----------------|-----------------------------------------------|------------------------|---------------------|
