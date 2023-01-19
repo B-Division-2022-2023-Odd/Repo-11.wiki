@@ -35,8 +35,6 @@
 --------------------------
  6.3.1 
  
-![image](https://user-images.githubusercontent.com/119655396/212970818-9494328d-4a5e-40e1-90bf-4d1717e91539.png)
-
   
 6.4 Gear sizing
 
