@@ -47,7 +47,8 @@
 ![image](https://user-images.githubusercontent.com/119655396/213926874-1e598482-4da0-46b8-a336-85cc0f353650.png)
  
 
-6.4 Gear sizing
+6.4 Gear sizing.
+--------------------------------------------------------
 
 1.Flip board(left and right)
   height=0.01m
