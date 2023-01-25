@@ -33,7 +33,17 @@
 
 6.3 Circuit Diagram.
 --------------------------
- 6.3.1 
+6.3.1 Sensing Process.
+![image](https://user-images.githubusercontent.com/119655396/214655051-15944d71-c6f2-44a7-ad07-ea89d2b06738.png)
+
+
+6.3.2 Folding Process.
+![WhatsApp Image 2023-01-25 at 23 54 13](https://user-images.githubusercontent.com/119655396/214651854-cdc33427-e863-4bae-8e3e-8ed02ec9801f.jpg)
+
+6.3.3 Despensing Process.
+![WhatsApp Image 2023-01-25 at 23 55 58](https://user-images.githubusercontent.com/119655396/214652497-6f471f7d-354e-48d3-9d1c-cf381c08f9c6.jpg)
+
+6.3.4 Integrated Part of Cloth Folding Machine.
 ![image](https://user-images.githubusercontent.com/119655396/213926874-1e598482-4da0-46b8-a336-85cc0f353650.png)
  
 
