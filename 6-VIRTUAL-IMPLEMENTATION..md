@@ -20,7 +20,7 @@
 |-----|----------------|-----------------------------------------------|------------------------|---------------------|
 |01|Button|Plastic|Rough and high strength|1|
 |02|PIR sensor|Plastic and glass fibers with electric materials|Rugged high speed sensor sensing the ranges up to 200m|2|
-|03|Hinges|steel,rod|2cm long with have net bolts|5|
+|03|Hinges|steel,rod|2cm long with have net bolts|6|
 |04|Flipping boards|Acrylic sheet and plastic|(10x20)m,(10x10)m|4|
 |05|Micro servo motor|-|10gm-cm,360|4|
 |06|DC-Motor|-|12v,10rpm|4|
