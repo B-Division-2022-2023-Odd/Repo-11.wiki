@@ -28,7 +28,7 @@
 |08|Rock|Steel|10m,Length|2|
 |19|LED|-|2mm,high volt|2|
 |10|Trey|Made up of plastic|(5x5x5x5)m|1|
-|11|Net and Bolts|Steel,Rod|its used on hinges|20|
+|11|Nut and Bolts|Steel,Rod|its used on hinges|20|
 |12|Flipping Mechanism |made up of mechatronics|High strength and 2x2m, automatic despensing the cloths after folding process completed|1|3
 
 6.3 Circuit Diagram.
