@@ -116,6 +116,11 @@ HINGES.
 
 ![image](https://user-images.githubusercontent.com/119655396/216322677-3ce475d0-8ad8-4a6b-85d5-3625a979a2c5.png)
 
+DC MOTOR.
+
+![WhatsApp Image 2023-01-19 at 20 08 12](https://user-images.githubusercontent.com/119655396/216327673-a703d90e-f1c8-4052-bfec-d692b245e311.jpg)
+
+
 LEFT AND RIGHT FLIPPING BOARDS.
 
 ![image](https://user-images.githubusercontent.com/119655396/216321168-fae38f4b-cd7f-437a-9ac2-29b5558d6f01.png)
