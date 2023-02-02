@@ -47,82 +47,57 @@
 ![image](https://user-images.githubusercontent.com/119655396/213926874-1e598482-4da0-46b8-a336-85cc0f353650.png)
  
 
-6.4 Gear sizing.
+6.4 MOTOR SIZING.
 --------------------------------------------------------
 
-1.Flip board(left and right)
-  height=0.01m
-  length=0.4m
-  width=0.25m 
-Volume=(h*l*w)*2
-Volume=(0.01*0.4*0.25)*2
-    V1=0.002m^3
+Mass=Density * Volume
 
-2.Flip board(on top)
-  height=0.01m 
-  length=0.3m
-  width=0.25m
-Volume=(h*l*w)
-    V2=0.00075m^3
+Mass= 1.18 * (25 * 8.5 * 0.5)
 
-3.Flip board(fixed)
-  height=0.01m
-  length=0.3m
-  width=0.25m
-Volume=(h*l*w)
-    V3=0.00075m^3
+=125g i.e 0.125kg
 
-4.Gear
-  Radius=0.025m
-  Thickness=0.015m
-  V4=(4/3)*3.14*(0.025)^3
-  V4=0.0000156m^3
+TORQUE= Radius * Force
 
-5.Rods
-  Radius=0.01m
-  h=0.5m
-  V5=3.14*r^2*h
-  V5=0.000157m^3
+We Know That,
 
-6.Despensing Box
-  height=0.3m
-  length=0.3m
-  width=0.025m
-  V6=0.00225m^3 
+Force=Mass * Gravity
 
+:.T1=8.5 * 0.125 * 9.8
 
-Mass: 
-M1=density*V1
-M1=1200*0.002
-M1=2.4kg
+:.T1=10.4125Nm
 
-M2=density*V2
-M2=1200*0.00075
-M2=0.9kg
+T1*Factor of safety
 
-M3=density*V3
-M3=1200*0.00075
-M3=0.9kg
+We Know that,
 
-M4=density*V4
-M4=7800*0.0000156
-M4=0.12168kg
+Factor of safety=1.5
 
-M5=density*V5
-M5=7800*0.000157
-M5=1.2246kg
+:.T1 * 1.5=15.61875Nm ~ 16Nm
 
-M6=density*V6
-M6= 940*0.0225
-M6=2.115kg
+:.SERVO MOTOR 1 and 2= 100rpm
 
-M=M1+M2+M3+M4+M5+M6
-M=7.66kg
+Mass=Density*Volume
 
-F=m*g
-F=7.66*9.8
-F=75.068N
-F=u*m*g
-F=0.6*7.66*9.8
-F=45.04N
+Mass= 1.18 * (10 * 17 * 0.5)
 
+=100.3g i.e 0.100kg
+
+TORQUE= Radius*Force
+
+We Know That,
+
+Force=Mass*Gravity
+
+:.T2=17 * 0.100 * 9.8
+
+:.T2=16.70998Nm
+
+T2 * Factor of safety
+
+We Know that,
+
+Factor of safety=1.5
+
+:.T1 * 1.5 = 25.06497Nm ~ 25Nm
+
+:.SERVO MOTOR 3, 4 and 5= 100rpm
