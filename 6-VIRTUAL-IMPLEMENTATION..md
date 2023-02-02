@@ -101,3 +101,39 @@ Factor of safety=1.5
 :.T1 * 1.5 = 25.06497Nm ~ 25Nm
 
 :.SERVO MOTOR 3, 4 and 5= 100rpm
+
+6.5 3D-MODELLING.
+-------------------------------------------------------------------
+GEAR.
+
+![image](https://user-images.githubusercontent.com/119655396/216320040-7135edcb-7f59-41a4-bc5d-f5263d5c8eef.png)
+
+ROCK.
+
+![image](https://user-images.githubusercontent.com/119655396/216319658-123d7de8-fa56-4d07-9170-97374c897894.png)
+
+HINGES.
+
+![image](https://user-images.githubusercontent.com/119655396/216322677-3ce475d0-8ad8-4a6b-85d5-3625a979a2c5.png)
+
+LEFT AND RIGHT FLIPPING BOARDS.
+
+![image](https://user-images.githubusercontent.com/119655396/216321168-fae38f4b-cd7f-437a-9ac2-29b5558d6f01.png)
+
+TOP AND BOTTOM FLIPPING BOARDS.
+
+![image](https://user-images.githubusercontent.com/119655396/216321959-4ef52d8c-ecc8-4620-a682-f9d8a2f819a0.png)
+
+NUT AND BOLT.
+
+![image](https://user-images.githubusercontent.com/119655396/216322965-6e5d81c6-3839-4033-aed5-657d0de846ea.png)
+
+CLOTH FOLDING MACHINE.
+
+![image](https://user-images.githubusercontent.com/119655396/216323339-98db369a-0236-41f6-94a0-f7f8ff5a6aa8.png)
+
+![image](https://user-images.githubusercontent.com/119655396/216323943-c612186f-8ed2-4975-b3a4-f3e19ba3f14c.png)
+
+![image](https://user-images.githubusercontent.com/119655396/216324464-77b2e394-1ff2-436b-9f4c-dc061ab9ee51.png)
+
+
