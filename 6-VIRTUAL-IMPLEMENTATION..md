@@ -82,10 +82,6 @@ Factor of safety=1.5
 
 6.4 3D-MODELLING.
 -------------------------------------------------------------------
-GEAR.
-
-![image](https://user-images.githubusercontent.com/119655396/216320040-7135edcb-7f59-41a4-bc5d-f5263d5c8eef.png)
-
 
 HINGES.
 
