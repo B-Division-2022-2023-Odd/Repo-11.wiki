@@ -122,5 +122,5 @@ CLOTH FOLDING MACHINE.
 |08|clips|-|-|4|
 |09|LED|-|-|1|
 |10|Insulation tape|-|-|1|
-|11|Nut and Bolts|Steel|-|20|
-|12|Acrylic sheet|60x60cm|-|1|
+|11|Nut and Bolts|Steel|-|40|
+
