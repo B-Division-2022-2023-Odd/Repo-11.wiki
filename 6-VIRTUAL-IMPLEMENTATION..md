@@ -98,18 +98,11 @@ HINGES.
 ![image](https://user-images.githubusercontent.com/119655396/216322677-3ce475d0-8ad8-4a6b-85d5-3625a979a2c5.png)
 
 
-LEFT AND RIGHT FLIPPING BOARDS.
-
-![image](https://user-images.githubusercontent.com/119655396/216321168-fae38f4b-cd7f-437a-9ac2-29b5558d6f01.png)
-
-TOP AND BOTTOM FLIPPING BOARDS.
-
-![image](https://user-images.githubusercontent.com/119655396/216321959-4ef52d8c-ecc8-4620-a682-f9d8a2f819a0.png)
-
 
 CLOTH FOLDING MACHINE.
 
-![image](https://user-images.githubusercontent.com/119655396/216323339-98db369a-0236-41f6-94a0-f7f8ff5a6aa8.png)
+![image](https://user-images.githubusercontent.com/119655396/217761313-d9d2f1e1-8c84-4d1e-8368-819d303a2492.png)
+
 
 ![image](https://user-images.githubusercontent.com/119655396/216323943-c612186f-8ed2-4975-b3a4-f3e19ba3f14c.png)
 
@@ -121,14 +114,13 @@ CLOTH FOLDING MACHINE.
 |-----|----------------|-----------------------------------------------|------------------------|---------------------|
 |01|Button|Plastic|Rough and high strength|1|
 |02|PIR sensor|Plastic and glass fibers with electric materials|Rugged high speed sensor sensing the ranges up to 200m|1|
-|03|Hinges|steel,rod|2cm long with have net bolts|6|
+|03|Hinges|steel|2cm long with have net bolts|6|
 |04|Flipping boards|Foam sheet|l=60cm,b=15,thick=5mm|4|
 |05|servo motor|-|360dgr|4|
 |06|single standard wire|-|-|
-|07|clamps|steel|12|
-|08|clips|-|4|
-|09|LED|-|2|
-|10|Trey|Made up of foam sheet(5x5x5x5)m|
-|11|Insulation tape|-|1|
-|12|Nut and Bolts|Steel|20|
-|13|Acrylic sheet|60x60cm|1|
+|07|clamps|steel|-|12|
+|08|clips|-|-|4|
+|09|LED|-|-|1|
+|10|Insulation tape|-|-|1|
+|11|Nut and Bolts|Steel|-|20|
+|12|Acrylic sheet|60x60cm|-|1|
