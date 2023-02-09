@@ -14,40 +14,24 @@
 ![image](https://user-images.githubusercontent.com/119655396/213251809-eb69327a-e511-402d-b15c-a2034b044985.png)
 
 
-6.2 BILL OF MATERIALS (BOM).
----------------------------------------------------------
-|SL.NO|  PART NAME     |   MATERIAL WITH WHICH THE PART IS MADE UP OF  | DESRIPTION ABOUT PART  |  QUANTITY REQUIRED  |
-|-----|----------------|-----------------------------------------------|------------------------|---------------------|
-|01|Button|Plastic|Rough and high strength|1|
-|02|PIR sensor|Plastic and glass fibers with electric materials|Rugged high speed sensor sensing the ranges up to 200m|2|
-|03|Hinges|steel,rod|2cm long with have net bolts|6|
-|04|Flipping boards|Acrylic sheet and plastic|(10x20)m,(10x10)m|4|
-|05|Micro servo motor|-|10gm-cm,360|4|
-|06|DC-Motor|-|12v,10rpm|4|
-|07|Pinion(motor)|Steel|High strength,rough in circular shape|2|
-|08|Rock|Steel|10m,Length|2|
-|19|LED|-|2mm,high volt|2|
-|10|Trey|Made up of plastic|(5x5x5x5)m|1|
-|11|Nut and Bolts|Steel,Rod|its used on hinges|20|
-|12|Flipping Mechanism |made up of mechatronics|High strength and 2x2m, automatic despensing the cloths after folding process completed|1|3
 
-6.3 Circuit Diagram.
+6.2 Circuit Diagram.
 --------------------------
-6.3.1 Sensing Process.
+6.2.1 Sensing Process.
 ![image](https://user-images.githubusercontent.com/119655396/214655051-15944d71-c6f2-44a7-ad07-ea89d2b06738.png)
 
 
-6.3.2 Folding Process.
+6.2.2 Folding Process.
 ![WhatsApp Image 2023-01-25 at 23 54 13](https://user-images.githubusercontent.com/119655396/214651854-cdc33427-e863-4bae-8e3e-8ed02ec9801f.jpg)
 
-6.3.3 Despensing Process.
+6.2.3 Despensing Process.
 ![WhatsApp Image 2023-01-25 at 23 55 58](https://user-images.githubusercontent.com/119655396/214652497-6f471f7d-354e-48d3-9d1c-cf381c08f9c6.jpg)
 
-6.3.4 Integrated Part of Cloth Folding Machine.
+6.2.4 Integrated Part of Cloth Folding Machine.
 ![image](https://user-images.githubusercontent.com/119655396/213926874-1e598482-4da0-46b8-a336-85cc0f353650.png)
  
 
-6.4 MOTOR SIZING.
+6.3 MOTOR SIZING.
 --------------------------------------------------------
 
 Mass=Density * Volume
@@ -102,23 +86,16 @@ Factor of safety=1.5
 
 :.SERVO MOTOR 3, 4 and 5= 100rpm
 
-6.5 3D-MODELLING.
+6.4 3D-MODELLING.
 -------------------------------------------------------------------
 GEAR.
 
 ![image](https://user-images.githubusercontent.com/119655396/216320040-7135edcb-7f59-41a4-bc5d-f5263d5c8eef.png)
 
-ROCK.
-
-![image](https://user-images.githubusercontent.com/119655396/216319658-123d7de8-fa56-4d07-9170-97374c897894.png)
 
 HINGES.
 
 ![image](https://user-images.githubusercontent.com/119655396/216322677-3ce475d0-8ad8-4a6b-85d5-3625a979a2c5.png)
-
-DC MOTOR.
-
-![WhatsApp Image 2023-01-19 at 20 08 12](https://user-images.githubusercontent.com/119655396/216327673-a703d90e-f1c8-4052-bfec-d692b245e311.jpg)
 
 
 LEFT AND RIGHT FLIPPING BOARDS.
@@ -129,9 +106,6 @@ TOP AND BOTTOM FLIPPING BOARDS.
 
 ![image](https://user-images.githubusercontent.com/119655396/216321959-4ef52d8c-ecc8-4620-a682-f9d8a2f819a0.png)
 
-NUT AND BOLT.
-
-![image](https://user-images.githubusercontent.com/119655396/216322965-6e5d81c6-3839-4033-aed5-657d0de846ea.png)
 
 CLOTH FOLDING MACHINE.
 
@@ -141,4 +115,20 @@ CLOTH FOLDING MACHINE.
 
 ![image](https://user-images.githubusercontent.com/119655396/216324464-77b2e394-1ff2-436b-9f4c-dc061ab9ee51.png)
 
-
+6.5 BILL OF MATERIALS.
+-----------------------------------------------------
+|SL.NO|  PART NAME     |   MATERIAL WITH WHICH THE PART IS MADE UP OF  | DESRIPTION ABOUT PART  |  QUANTITY REQUIRED  |
+|-----|----------------|-----------------------------------------------|------------------------|---------------------|
+|01|Button|Plastic|Rough and high strength|1|
+|02|PIR sensor|Plastic and glass fibers with electric materials|Rugged high speed sensor sensing the ranges up to 200m|1|
+|03|Hinges|steel,rod|2cm long with have net bolts|6|
+|04|Flipping boards|Foam sheet|l=60cm,b=15,thick=5mm|4|
+|05|servo motor|-|360dgr|4|
+|06|single standard wire|-|-|
+|07|clamps|steel|12|
+|08|clips|-|4|
+|09|LED|-|2|
+|10|Trey|Made up of foam sheet(5x5x5x5)m|
+|11|Insulation tape|-|1|
+|12|Nut and Bolts|Steel|20|
+|13|Acrylic sheet|60x60cm|1|
