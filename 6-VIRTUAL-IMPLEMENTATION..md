@@ -28,57 +28,43 @@
 6.3 MOTOR SIZING.
 --------------------------------------------------------
 
-Mass=Density * Volume
+1.Fliping board 1: l=0.6m b=0.15m t=0.005m V=lbt v1=0.60.150.005 v1=0.00045m^3
 
-Mass= 1.18 * (25 * 8.5 * 0.5)
+Mass=volumedensity m=0.000450.048 m=0.000216kg/m^3
 
-=125g i.e 0.125kg
+Force=mg Force=0.0002169.8 Force=0.0021168 N
 
-TORQUE= Radius * Force
+F=umg F=0.60.0002169.8 F=0.00127008 N
 
-We Know That,
+T=Fr T=0.001270080.3m T=0.000381024 N/m
 
-Force=Mass * Gravity
+2.Fliping board 2 : l=0.3m b=0.25m t=0.005m V2=lbt V2=0.000375m^3
 
-:.T1=8.5 * 0.125 * 9.8
+Mass=volumedensity mass=0.0003750.048 mass=0.000018 kg/m^3
 
-:.T1=10.4125Nm
+Force=mg Force=0.0000189.8 Force=0.0001764N
 
-T1*Factor of safety
+F=umg F=0.60.0000189.8 F=0.00010584N
 
-We Know that,
+T=Fr T=0.0001058430cm T=0.003175 N/m
 
-Factor of safety=1.5
+Tmax=T*1.5 Tmax=0.0047628 N/m
 
-:.T1 * 1.5=15.61875Nm ~ 16Nm
+T=0.0047628*9.8 T=0.04667544 N/m
 
-:.SERVO MOTOR 1 and 2= 100rpm
+2.Flipping board 2:l=0.3m b=0.25m t=0.005m V2=lbw V2=0.30.250.005 V2=0.000375m^3
 
-Mass=Density*Volume
+Mass=vdensity mass=0.0003750.048 mass=0.000018kg/m^3
 
-Mass= 1.18 * (10 * 17 * 0.5)
+Force=mg force=0.0000189.8 force=0.0001764N
 
-=100.3g i.e 0.100kg
+F=umg F=0.6*0.0001764 F=0.00010584N
 
-TORQUE= Radius*Force
+T=Fr T=0.0001058430 T=0.0031752 N/m
 
-We Know That,
+Tmax=T1.5 Tmax=0.00317521.5 Tmax=0.0047628 N/m
 
-Force=Mass*Gravity
-
-:.T2=17 * 0.100 * 9.8
-
-:.T2=16.70998Nm
-
-T2 * Factor of safety
-
-We Know that,
-
-Factor of safety=1.5
-
-:.T1 * 1.5 = 25.06497Nm ~ 25Nm
-
-:.SERVO MOTOR 3, 4 and 5= 100rpm
+T=Tmax/g T=0.0047628/9.8 T=0.0004864N/m
 
 6.4 3D-MODELLING.
 -------------------------------------------------------------------
@@ -102,15 +88,14 @@ CLOTH FOLDING MACHINE.
 -----------------------------------------------------
 |SL.NO|  PART NAME     |   MATERIAL WITH WHICH THE PART IS MADE UP OF  | DESRIPTION ABOUT PART  |  QUANTITY REQUIRED  |
 |-----|----------------|-----------------------------------------------|------------------------|---------------------|
-|01|Button|Plastic|Rough and high strength|1|
-|02|PIR sensor|Plastic and glass fibers with electric materials|Rugged high speed sensor sensing the ranges up to 200m|1|
-|03|Hinges|steel|2cm long with have net bolts|6|
-|04|Flipping boards|Foam sheet|l=60cm,b=15,thick=5mm|4|
-|05|servo motor|-|360dgr|4|
-|06|single standard wire|-|-|
-|07|clamps|steel|-|12|
-|08|clips|-|-|4|
-|09|LED|-|-|1|
-|10|Insulation tape|-|-|1|
-|11|Nut and Bolts|Steel|-|40|
+|01|Hinges|steel|4cml|6|
+|02|Flipping boards|Foam sheet|l=60cm,b=15,thick=5mm|2|
+|03|single standard wire|-|-|
+|04|L-clamps|steel|-|12|
+|05|clips|-|-|4|
+|06|Insulation tape|-|-|1|
+|07|Nut and Bolts|Steel|-|40|
+|08|Foam sheet|60x60x10m|1|
+|09|Foam sheet|30x15x5mm|2|
+|10|Foam sheet|25x30x5mm|2|
 
