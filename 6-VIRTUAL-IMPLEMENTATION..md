@@ -22,7 +22,8 @@
 
 
 6.2.2 Integrated Part of Cloth Folding Machine.
-![image](https://user-images.githubusercontent.com/119655396/213926874-1e598482-4da0-46b8-a336-85cc0f353650.png)
+![WhatsApp Image 2023-03-07 at 18 01 01](https://user-images.githubusercontent.com/119655396/225653230-c727dec4-0d98-48b2-9aac-886fe0bb2605.jpg)
+
  
 
 6.3 MOTOR SIZING.
@@ -69,9 +70,6 @@ T=Tmax/g T=0.0047628/9.8 T=0.0004864N/m
 6.4 3D-MODELLING.
 -------------------------------------------------------------------
 
-HINGES.
-
-![image](https://user-images.githubusercontent.com/119655396/216322677-3ce475d0-8ad8-4a6b-85d5-3625a979a2c5.png)
 
 
 
